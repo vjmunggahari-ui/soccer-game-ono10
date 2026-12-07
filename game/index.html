@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kampung Cup — Floodlit Street Final</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <div style="position:relative">
+    <canvas id="game" width="1280" height="480"></canvas>
+    <button id="rematch-btn" type="button" hidden style="position:absolute; left:50%; top:352px; transform:translateX(-50%); z-index:5; padding:12px 34px; font:bold 18px system-ui, sans-serif; color:#08101c; background:#ffd23e; border:3px solid #ffffff; border-radius:10px; cursor:pointer; box-shadow:0 4px 18px rgba(0,0,0,0.55);">Rematch</button>
+  </div>
+  <p class="hint">WASD / arrows — move &nbsp;·&nbsp; hold mouse or Space — charge a curl shot, release to shoot &nbsp;·&nbsp; X — pass &nbsp;·&nbsp; Shift — sprint &nbsp;·&nbsp; M — mute</p>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
